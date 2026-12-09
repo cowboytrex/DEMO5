@@ -1,0 +1,6 @@
+{
+  "name": "GAO FusionTrack",
+  "description": "Hybrid BLE + UHF RFID Dock-Door and Aisle Telemetry Fusion Platform with Interactive 3D Hardware Showcase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
